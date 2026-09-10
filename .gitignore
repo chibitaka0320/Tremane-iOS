@@ -35,6 +35,9 @@ yarn-error.*
 .env*.local
 .env
 
+# Firebase CLI local cache
+.firebase/
+
 # typescript
 *.tsbuildinfo
 
